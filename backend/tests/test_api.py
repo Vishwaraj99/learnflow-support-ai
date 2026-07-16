@@ -1,8 +1,15 @@
-from fastapi.testclient import TestClient
-from unittest.mock import patch
+import sys
+from pathlib import Path
+from unittest.mock import MagicMock
 
-with patch("app.llm.generate_response", return_value="Test response"):
-    from app.main import app
+# Make backend importable
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
+# Mock the OpenAI SDK before importing the app
+sys.modules["openai"] = MagicMock()
+
+from fastapi.testclient import TestClient
+from app.main import app
 
 client = TestClient(app)
 
