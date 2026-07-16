@@ -1,6 +1,8 @@
 from fastapi.testclient import TestClient
+from unittest.mock import patch
 
-from app.main import app
+with patch("app.llm.generate_response", return_value="Test response"):
+    from app.main import app
 
 client = TestClient(app)
 
@@ -20,9 +22,7 @@ def test_health():
 def test_empty_message():
     response = client.post(
         "/chat",
-        json={
-            "message": ""
-        }
+        json={"message": ""}
     )
 
     assert response.status_code == 200
