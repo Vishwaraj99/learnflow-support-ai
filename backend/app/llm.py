@@ -8,15 +8,11 @@ MODEL = "openrouter/auto"
 
 
 def generate_response(question: str, context: list):
-
-    # No FAQ found
     if not context:
         return "I couldn't find that information in our knowledge base."
 
     api_key = os.getenv("OPENROUTER_API_KEY")
 
-    # If no API key is available (e.g. GitHub Actions),
-    # return the FAQ answer directly instead of crashing.
     if not api_key:
         return context[0]["answer"]
 
@@ -54,13 +50,8 @@ Customer Question:
     try:
         completion = client.chat.completions.create(
             model=MODEL,
-            messages=[
-                {
-                    "role": "user",
-                    "content": prompt
-                }
-            ],
-            temperature=0
+            messages=[{"role": "user", "content": prompt}],
+            temperature=0,
         )
 
         return completion.choices[0].message.content.strip()
