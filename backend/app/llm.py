@@ -4,11 +4,6 @@ from openai import OpenAI
 
 load_dotenv()
 
-client = OpenAI(
-    api_key=os.getenv("OPENROUTER_API_KEY"),
-    base_url="https://openrouter.ai/api/v1",
-)
-
 MODEL = "openrouter/auto"
 
 
@@ -17,6 +12,18 @@ def generate_response(question: str, context: list):
     # No FAQ found
     if not context:
         return "I couldn't find that information in our knowledge base."
+
+    api_key = os.getenv("OPENROUTER_API_KEY")
+
+    # If no API key is available (e.g. GitHub Actions),
+    # return the FAQ answer directly instead of crashing.
+    if not api_key:
+        return context[0]["answer"]
+
+    client = OpenAI(
+        api_key=api_key,
+        base_url="https://openrouter.ai/api/v1",
+    )
 
     faq_context = ""
 
@@ -30,7 +37,6 @@ def generate_response(question: str, context: list):
 You are LearnFlow's AI customer support assistant.
 
 Rules:
-
 1. Answer ONLY using the FAQ context.
 2. Never use outside knowledge.
 3. If the answer is not present in the FAQ context, reply exactly:
@@ -46,7 +52,6 @@ Customer Question:
 """
 
     try:
-
         completion = client.chat.completions.create(
             model=MODEL,
             messages=[
@@ -60,5 +65,5 @@ Customer Question:
 
         return completion.choices[0].message.content.strip()
 
-    except Exception as e:
-        return f"Error: {str(e)}"
+    except Exception:
+        return context[0]["answer"]
