@@ -1,0 +1,186 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI",sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#eef2ff,#dbeafe);
+}
+
+.app{
+  width:900px;
+  height:92vh;
+  margin:20px auto;
+  background:white;
+  border-radius:18px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+.chat-box{
+  flex:1;
+  overflow-y:auto;
+  padding:30px;
+  background:#f8fafc;
+}
+
+.welcome{
+  text-align:center;
+  margin-top:120px;
+  color:#160f0d;
+}
+
+.welcome h2{
+  font-size:36px;
+  margin-bottom:15px;
+  color:#f8450f;
+  font-weight:700;
+}
+
+.message{
+  margin-bottom:22px;
+  animation:fade .3s ease;
+}
+
+.user-message{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+}
+
+.bot-message{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.message-header{
+  font-size:14px;
+  color:#64748b;
+  margin-bottom:6px;
+  font-weight:600;
+}
+
+.message-text{
+  padding:16px 20px;
+  border-radius:18px;
+  line-height:1.6;
+  max-width:70%;
+  word-wrap:break-word;
+}
+
+.user-message .message-text{
+  background:#2563eb;
+  color:white;
+  border-bottom-right-radius:6px;
+}
+
+.bot-message .message-text{
+  background:white;
+  border:1px solid #e2e8f0;
+  color:#1e293b;
+  border-bottom-left-radius:6px;
+}
+
+.summary-card{
+  margin-top:12px;
+  background:#fff7ed;
+  border-left:5px solid #0c0c0c;
+  padding:15px;
+  border-radius:10px;
+  max-width:70%;
+}
+
+.summary-card h4{
+  color:#b45309;
+  margin-bottom:8px;
+}
+
+.summary-card p{
+  color:#78350f;
+  line-height:1.5;
+}
+
+.typing{
+  font-style:italic;
+  color:#64748b;
+  margin-top:10px;
+}
+
+.input-area{
+  display:flex;
+  padding:18px;
+  background:white;
+  border-top:1px solid #e5e7eb;
+}
+
+.input-area input{
+  flex:1;
+  padding:16px;
+  border-radius:12px;
+  border:1px solid #d1d5db;
+  font-size:16px;
+  outline:none;
+}
+
+.input-area input:focus{
+  border-color:#2563eb;
+}
+
+.input-area button{
+  margin-left:12px;
+  width:120px;
+  border:none;
+  border-radius:12px;
+  background:#2563eb;
+  color:rgb(16, 16, 16);
+  cursor:pointer;
+  font-size:16px;
+  transition:.3s;
+}
+
+.input-area button:hover{
+  background:#1d4ed8;
+}
+
+@keyframes fade{
+  from{
+    opacity:0;
+    transform:translateY(15px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#cbd5e1;
+  border-radius:20px;
+}
+
+@media(max-width:900px){
+
+.app{
+    width:98%;
+    height:95vh;
+}
+
+.message-text,
+.summary-card{
+    max-width:90%;
+}
+
+.input-area button{
+    width:90px;
+}
+
+}

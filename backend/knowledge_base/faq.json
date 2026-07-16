@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "What is LearnFlow?",
+    "answer": "LearnFlow is an online learning platform offering professional courses in programming, data science, design, and business."
+  },
+  {
+    "id": 2,
+    "question": "How do I create an account?",
+    "answer": "Click Sign Up on the homepage, enter your email, create a password, and verify your email address."
+  },
+  {
+    "id": 3,
+    "question": "How can I reset my password?",
+    "answer": "Click 'Forgot Password' on the login page and follow the instructions sent to your email."
+  },
+  {
+    "id": 4,
+    "question": "Can I download videos?",
+    "answer": "Premium subscribers can download course videos using the LearnFlow mobile application."
+  },
+  {
+    "id": 5,
+    "question": "Do courses expire?",
+    "answer": "No. Purchased courses provide lifetime access unless otherwise specified."
+  },
+  {
+    "id": 6,
+    "question": "Do I receive a certificate?",
+    "answer": "Yes. A certificate is issued after successfully completing all required lessons and quizzes."
+  },
+  {
+    "id": 7,
+    "question": "Which payment methods are accepted?",
+    "answer": "We accept Visa, MasterCard, UPI, and PayPal."
+  },
+  {
+    "id": 8,
+    "question": "Can I change my email address?",
+    "answer": "Yes. Go to Account Settings and update your email after verification."
+  },
+  {
+    "id": 9,
+    "question": "Is there a mobile app?",
+    "answer": "Yes. LearnFlow is available on Android and iOS."
+  },
+  {
+    "id": 10,
+    "question": "Can I access courses offline?",
+    "answer": "Offline access is available only for downloaded lessons in the mobile app."
+  },
+  {
+    "id": 11,
+    "question": "How do I contact an instructor?",
+    "answer": "Use the Discussion section available on each course page."
+  },
+  {
+    "id": 12,
+    "question": "How do quizzes work?",
+    "answer": "Each course contains quizzes that test your understanding after every module."
+  },
+  {
+    "id": 13,
+    "question": "Can I cancel my subscription?",
+    "answer": "Yes. You can cancel your subscription anytime from Billing Settings."
+  },
+  {
+    "id": 14,
+    "question": "Is there a free trial?",
+    "answer": "Yes. New users receive a 7-day free trial."
+  },
+  {
+    "id": 15,
+    "question": "How can I update my profile?",
+    "answer": "Go to Profile Settings and edit your personal information."
+  },
+  {
+    "id": 16,
+    "question": "Can I share my account?",
+    "answer": "No. Account sharing is not permitted under our Terms of Service."
+  },
+  {
+    "id": 17,
+    "question": "How do I change my password?",
+    "answer": "Navigate to Security Settings and choose Change Password."
+  },
+  {
+    "id": 18,
+    "question": "Does LearnFlow offer student discounts?",
+    "answer": "Yes. Verified students receive a 20% discount on annual subscriptions."
+  },
+  {
+    "id": 19,
+    "question": "Which browsers are supported?",
+    "answer": "LearnFlow supports Chrome, Firefox, Edge, and Safari."
+  },
+  {
+    "id": 20,
+    "question": "How often are new courses added?",
+    "answer": "New courses are published every month."
+  }
+]
